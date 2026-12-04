@@ -1,0 +1,6 @@
+# 只上傳筆記：影片、字幕、轉錄稿、PDF、圖片等只留在本機
+*
+!*/
+!README.md
+!.gitignore
+!.gitkeep
